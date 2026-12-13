@@ -1,0 +1,6 @@
+{
+  "name": "research/cr-bb-test",
+  "type": "project",
+  "require": {},
+  "autoload": { "files": ["src/init.php"], "psr-4": { "App\\": "src/" } }
+}
